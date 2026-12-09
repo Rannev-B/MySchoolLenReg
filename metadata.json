@@ -1,0 +1,6 @@
+{
+  "name": "Дневник ЛО",
+  "description": "Школьный дневник для ГИС СОЛО (e-school.obr.lenreg.ru) в стиле Swiss UI Material You с режимом администратора для проверок.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

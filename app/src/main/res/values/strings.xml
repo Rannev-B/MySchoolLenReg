@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Дневник ЛО</string>
+    <string name="tab_diary">Дневник</string>
+    <string name="tab_grades">Оценки</string>
+    <string name="tab_portal">Портал</string>
+    <string name="tab_admin">Проверка</string>
+    <string name="portal_url">https://e-school.obr.lenreg.ru/</string>
+    <string name="portal_login_url">https://e-school.obr.lenreg.ru/authorize/login</string>
+    <string name="admin_banner_label">ADMIN MODE • ПРОВЕРКА СИСТЕМЫ</string>
+</resources>
